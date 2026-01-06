@@ -4,7 +4,7 @@ export type CardType = {
   likes: number;
   comments: number;
   date: string;
-}
+};
 
 export const mockPosts: CardType[] = [
   {

@@ -1,10 +1,8 @@
-
 import Data from "../Data/Data";
 
 const NavBar = () => {
   return (
     <nav className='flex items-center'>
-      
       <div className='flex gap-3 flex-col justify-between'>
         <div className='flex gap-4 items-center'>
           <span className='font-montserrat font-medium text-2xl'>
@@ -22,14 +20,14 @@ const NavBar = () => {
           <span>
             <span className='font-bold'>11,787</span> followers
           </span>
-        
+
           <span>
             <span className='font-bold'>112</span> following
           </span>
         </div>
         <div className='flex items-center'>
-            <span className="font-medium mr-3 text-lg">Data</span>
-            <Data />
+          <span className='font-medium mr-3 text-lg'>Data</span>
+          <Data />
         </div>
       </div>
     </nav>

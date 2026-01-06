@@ -29,8 +29,7 @@ const Card2 = ({ post }: { post: CardType }) => {
           </div>
         </div>
 
-        
-        <div className="flex flex-col gap-2 font-medium">
+        <div className='flex flex-col gap-2 font-medium'>
           <span>{post.date}</span>
           <div className='flex items-center gap-5 '>
             <div className='flex items-center gap-1'>
@@ -43,11 +42,10 @@ const Card2 = ({ post }: { post: CardType }) => {
             </div>
           </div>
         </div>
-        
-        
-        <div className="flex-col flex gap-2 font-medium">
-          <div className="">Image upload</div>
-          <div className="">{post.date}</div>
+
+        <div className='flex-col flex gap-2 font-medium'>
+          <div className=''>Image upload</div>
+          <div className=''>{post.date}</div>
         </div>
       </div>
     </div>
